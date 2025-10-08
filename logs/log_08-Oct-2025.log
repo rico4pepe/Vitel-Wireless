@@ -1,0 +1,21 @@
+Incoming POST request
+Payload received: {"MSISDN":"2347123456789","amount":1000,"paymentReference":"abc12345","productId":"5TbhgNBBGgl6","bundleId":101,"sourceType":"bank name","autoRenewal":false}
+Authenticating with Vitel API... Endpoint: client-login
+Request: POST https://iadmin.vitelwireless.com:5000/api/v1/subscribers/client-login
+POST payload JSON: {"clientName":"ringo","password":"Ring0V1#1@25"}
+Request headers: {"Content-Type":"application\/json"}
+Response Status: 200
+Response Headers: {"X-Powered-By":"Express","Access-Control-Allow-Origin":"*","Content-Type":"application\/json; charset=utf-8","Content-Length":"268","ETag":"W\/\"10c-qdRVTeJAAbai0wh6PuAV+MHrc4M\"","Date":"Wed, 08 Oct 2025 15:37:12 GMT","Connection":"keep-alive","Keep-Alive":"timeout=5"}
+Response Body: {"success":true,"message":"Login successful","token":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ill5Rjg1V05hcmQ3NnRkWCIsImNsaWVudE5hbWUiOiJyaW5nbyIsImNvZGUiOiJPUE1KQzAiLCJwYXJ0bmVySWQiOiIiLCJpYXQiOjE3NTk5Mzc4MzJ9.VeD6c96LjPSfkGYLPPVpwLp65ba0kxtrZdXHUneiwRE"}
+Token received successfully: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ill5Rjg1V05hcmQ3NnRkWCIsImNsaWVudE5hbWUiOiJyaW5nbyIsImNvZGUiOiJPUE1KQzAiLCJwYXJ0bmVySWQiOiIiLCJpYXQiOjE3NTk5Mzc4MzJ9.VeD6c96LjPSfkGYLPPVpwLp65ba0kxtrZdXHUneiwRE
+Sending Data Top-up request... Endpoint: data-topup
+Top-up payload: {"MSISDN":"2347123456789","amount":1000,"paymentReference":"abc12345","productId":"5TbhgNBBGgl6","bundleId":101,"sourceType":"bank name","autoRenewal":false}
+Top-up headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ill5Rjg1V05hcmQ3NnRkWCIsImNsaWVudE5hbWUiOiJyaW5nbyIsImNvZGUiOiJPUE1KQzAiLCJwYXJ0bmVySWQiOiIiLCJpYXQiOjE3NTk5Mzc4MzJ9.VeD6c96LjPSfkGYLPPVpwLp65ba0kxtrZdXHUneiwRE","Content-Type":"application\/json","Accept":"application\/json"}
+Request: POST https://iadmin.vitelwireless.com:5000/api/v1/subscribers/data-topup
+POST payload JSON: {"MSISDN":"2347123456789","amount":1000,"paymentReference":"abc12345","productId":"5TbhgNBBGgl6","bundleId":101,"sourceType":"bank name","autoRenewal":false}
+Request headers: {"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ill5Rjg1V05hcmQ3NnRkWCIsImNsaWVudE5hbWUiOiJyaW5nbyIsImNvZGUiOiJPUE1KQzAiLCJwYXJ0bmVySWQiOiIiLCJpYXQiOjE3NTk5Mzc4MzJ9.VeD6c96LjPSfkGYLPPVpwLp65ba0kxtrZdXHUneiwRE","Content-Type":"application\/json","Accept":"application\/json"}
+Response Status: 401
+Response Headers: {"X-Powered-By":"Express","Access-Control-Allow-Origin":"*","Content-Type":"application\/json; charset=utf-8","Content-Length":"157","ETag":"W\/\"9d-8C9k+FKQgkS0qCdZan3OSI8ZcoU\"","Date":"Wed, 08 Oct 2025 15:37:13 GMT","Connection":"keep-alive","Keep-Alive":"timeout=5"}
+Response Body: {"success":false,"message":"This account is not eligible for top-up. Contact support.","details":"Cannot read properties of undefined (reading 'i_account')"}
+Top-up Response Status: 401
+Top-up Response Body: {"success":false,"message":"This account is not eligible for top-up. Contact support.","details":"Cannot read properties of undefined (reading 'i_account')"}
